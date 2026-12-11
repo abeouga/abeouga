@@ -7,7 +7,7 @@
 <hr>
 
 ### 技術スタック
-<img width="1920" height="980" alt="使用技術 (1)" src="https://github.com/user-attachments/assets/def63a7d-990f-4740-a465-5a878a605030" />
+<img width="1920" height="980" alt="使用技術 (3)" src="https://github.com/user-attachments/assets/2cb7c459-d451-4c56-a6f8-d9e31747ba79" />
 
 
 
