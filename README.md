@@ -1,7 +1,15 @@
 <div align="center">
   
-# Hi, I'm abeouga <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="25" height="25" />
+# Hello! I'm 阿部桜雅(abe ouga) <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="25" height="25" />
+<ins>誰かの課題を見つけて、システムで解決したい</ins>と思い、本当に役に立つシステムを心がけて企画・開発を行っています。
+
 ### ポートフォリオ<br>https://portfolio-room.abeouga.workers.dev/
+<hr>
+
+### 技術スタック
+<img width="1920" height="980" alt="image" src="https://github.com/user-attachments/assets/f2bb35a7-6627-471b-ad5d-439a3496bd3c" />
+
+
 </div>
 
 
